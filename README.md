@@ -8,7 +8,7 @@ I also built [Reddit Intent Engine](https://github.com/Dweeb1578/reddit-intent-e
 
 ## Try something I built
 
-I followed the setup instructions for two of my own repos and both broke on import. So I built [Quickstart Check](https://github.com/Dweeb1578/quickstart-check). [Change the dependency](https://vrishabnair.vercel.app/quickstart/) and you can see the exact line that broke and what fixed it.
+Stripe's homepage in 2011 said “Payments for developers”. In 2026 it said “Financial infrastructure to grow your revenue”. I built [Internet Time Machine](https://internet-time-machine-vn.vercel.app/) because I wanted to see what happened in between. Try your own domain or [see what GitHub charged for private repos](https://internet-time-machine-vn.vercel.app/?site=github.com&page=pricing&from=2015&to=2026). [Here's the code.](https://github.com/Dweeb1578/internet-time-machine)
 
 [Listen to MOSaic](https://mosaic-listening-room.vercel.app/) and try "The missing medicine". The recording sounds clear. See if you can catch the word the speech recognizer missed. I built the demo alongside [our VoiceMOS research](https://github.com/Dweeb1578/voicemos-2026). The demo uses a separate quality model and saved transcripts.
 
