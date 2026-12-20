@@ -1,113 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-label="Figure 1. How the GTM systems I built connect end to end">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="364" viewBox="0 0 880 364" role="img" aria-label="How I build a GTM engine">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#9198a1"/>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#8b949e"/>
     </marker>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#58a6ff"/>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#58a6ff"/>
     </marker>
   </defs>
+
   <style>
-    .ft { font: 400 14px Georgia, 'Times New Roman', serif; fill: #e6edf3; }
-    .ftb { font: 700 14px Georgia, 'Times New Roman', serif; fill: #e6edf3; }
-    .fsub { font: 400 11px Tahoma, 'Segoe UI', sans-serif; fill: #9198a1; }
-    .sh { font: 700 10.5px Tahoma, 'Segoe UI', sans-serif; fill: #e6edf3; }
-    .sha { font: 700 10.5px Tahoma, 'Segoe UI', sans-serif; fill: #58a6ff; }
-    .bt { font: 700 11px Tahoma, 'Segoe UI', sans-serif; fill: #e6edf3; }
-    .bta { font: 700 11px Tahoma, 'Segoe UI', sans-serif; fill: #58a6ff; }
-    .bs { font: 400 9.5px Tahoma, 'Segoe UI', sans-serif; fill: #9198a1; }
-    .bsi { font: 400 9.5px Tahoma, 'Segoe UI', sans-serif; fill: #e6edf3; }
-    .bsb { font: 700 9.5px Tahoma, 'Segoe UI', sans-serif; fill: #e6edf3; }
-    .foot { font: 400 10.5px Tahoma, 'Segoe UI', sans-serif; fill: #9198a1; }
-    @keyframes dashflow { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
-    .flow { stroke-dasharray: 4 3; animation: dashflow 1.8s linear infinite; }
-    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+    .title { font: 700 17px 'Trebuchet MS', -apple-system, 'Segoe UI', sans-serif; fill: #f0f6fc; letter-spacing: -0.2px; }
+    .sub { font: 400 12px Tahoma, -apple-system, 'Segoe UI', sans-serif; fill: #8b949e; }
+    .stage-num { font: 700 10.5px Consolas, 'Courier New', monospace; fill: #8b949e; }
+    .stage-num-a { font: 700 10.5px Consolas, 'Courier New', monospace; fill: #58a6ff; }
+    .card-h { font: 700 14px 'Trebuchet MS', -apple-system, 'Segoe UI', sans-serif; fill: #f0f6fc; }
+    .card-ha { font: 700 14px 'Trebuchet MS', -apple-system, 'Segoe UI', sans-serif; fill: #58a6ff; }
+    .item-b { font: 700 11.5px Tahoma, -apple-system, 'Segoe UI', sans-serif; fill: #f0f6fc; }
+    .item-t { font: 400 11px Tahoma, -apple-system, 'Segoe UI', sans-serif; fill: #c9d1d9; }
+    .item-m { font: 400 10.5px Tahoma, -apple-system, 'Segoe UI', sans-serif; fill: #8b949e; }
+    .pill-t { font: 600 9.5px Consolas, 'Courier New', monospace; fill: #8b949e; }
+    .loop-t { font: 600 11px Tahoma, -apple-system, 'Segoe UI', sans-serif; fill: #c9d1d9; }
+    .foot { font: 400 11px Consolas, 'Courier New', monospace; fill: #8b949e; }
+
+    @keyframes dashflow { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .flow { stroke-dasharray: 5 4; animation: dashflow 1.9s linear infinite; }
+    .live-dot { animation: pulse 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow, .live-dot { animation: none; } }
   </style>
 
-  <rect x="0.5" y="0.5" width="879" height="309" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <!-- Clean framed canvas -->
+  <rect x="0.5" y="0.5" width="879" height="363" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
   <!-- Header -->
-  <text x="22" y="33" class="ft"><tspan class="ftb">Figure 1.</tspan> How the GTM systems I built connect end to end</text>
-  <text x="858" y="33" text-anchor="end" class="fsub">SpeechifyAI &amp; Zenskar production architecture</text>
-  <line x1="22" y1="43" x2="858" y2="43" stroke="#e6edf3" stroke-width="1"/>
+  <text x="26" y="34" class="title">How I build a GTM engine</text>
+  <text x="854" y="33" text-anchor="end" class="sub">From buyer signal to closed attribution loop</text>
+  <line x1="26" y1="48" x2="854" y2="48" stroke="#21262d" stroke-width="1"/>
 
-  <g transform="translate(22, 52)">
-    <text x="93" y="14" text-anchor="middle" class="sh">1. Acquisition &amp; Signals</text>
-    <text x="308" y="14" text-anchor="middle" class="sh">2. Enrichment &amp; Guardrails</text>
-    <text x="525" y="14" text-anchor="middle" class="sha">3. Cloud Run Agents + Slack</text>
-    <text x="740" y="14" text-anchor="middle" class="sh">4. CRM &amp; Measurement</text>
+  <!-- STAGE 1: Bring buyers in (x=26..204, w=178) -->
+  <rect x="26" y="68" width="178" height="206" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <!-- Search/Signal geometric icon -->
+  <circle cx="46" cy="90" r="6" fill="none" stroke="#f0f6fc" stroke-width="1.5"/>
+  <line x1="50.5" y1="94.5" x2="54.5" y2="98.5" stroke="#f0f6fc" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="64" y="94" class="card-h">1. Capture intent</text>
+  <line x1="40" y1="108" x2="190" y2="108" stroke="#21262d" stroke-width="1"/>
 
-    <!-- Col 1 -->
-    <rect x="6" y="26" width="174" height="50" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="15" y="45" class="bt">AI Search (AEO / GEO)</text>
-    <text x="15" y="61" class="bs">~50 -&gt; 3,000+ citations, schema</text>
+  <text x="40" y="131" class="item-b">AI Search (AEO / GEO)</text>
+  <text x="40" y="147" class="item-m">Pages &amp; schema LLMs cite</text>
 
-    <rect x="6" y="86" width="174" height="50" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="15" y="105" class="bt">Partners &amp; Paid Channels</text>
-    <text x="15" y="121" class="bs">370+ partners (~30K clicks), Ads</text>
+  <text x="40" y="177" class="item-b">Partners &amp; paid</text>
+  <text x="40" y="193" class="item-m">Affiliates, ads, dev demos</text>
 
-    <rect x="6" y="146" width="174" height="50" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="15" y="165" class="bt">Buyer-Signal Watchers</text>
-    <text x="15" y="181" class="bs">LinkedIn, job boards, Reddit, HN</text>
+  <text x="40" y="223" class="item-b">Buyer signals</text>
+  <text x="40" y="239" class="item-m">LinkedIn, job posts, Reddit</text>
 
-    <!-- Col 2 -->
-    <rect x="218" y="26" width="180" height="74" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="227" y="46" class="bt">Enrichment &amp; ICP Scoring</text>
-    <text x="227" y="62" class="bs">Scrapling, Apify, Apollo lookup</text>
-    <text x="227" y="77" class="bs">5-dimension LLM fit + fraud check</text>
-    <text x="227" y="92" class="bs">Caught 12.6% fraud (1,587 audit)</text>
+  <!-- Arrow 1 -> 2 -->
+  <line x1="204" y1="170" x2="238" y2="170" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arr)"/>
 
-    <rect x="218" y="114" width="180" height="82" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="227" y="134" class="bt">Firestore Dedupe &amp; Routing</text>
-    <text x="227" y="150" class="bs">Signed webhooks + idempotency</text>
-    <text x="227" y="165" class="bs">Contact-history suppression</text>
-    <text x="227" y="180" class="bs">Account-sticky Deal owner routing</text>
+  <!-- STAGE 2: Filter & enrich (x=242..420, w=178) -->
+  <rect x="242" y="68" width="178" height="206" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <!-- Filter geometric icon -->
+  <path d="M 256 84 H 270 L 265 91 V 97 L 261 95 V 91 Z" fill="none" stroke="#f0f6fc" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="278" y="94" class="card-h">2. Qualify &amp; clean</text>
+  <line x1="256" y1="108" x2="406" y2="108" stroke="#21262d" stroke-width="1"/>
 
-    <!-- Col 3 -->
-    <rect x="436" y="26" width="178" height="78" fill="#121d2f" stroke="#58a6ff" stroke-width="1.4"/>
-    <text x="445" y="46" class="bta">Speed-to-Lead (~30 sec)</text>
-    <text x="445" y="62" class="bsi">Drafts tailored reply + Attio slots</text>
-    <text x="445" y="77" class="bsi">Slack approval card before Gmail</text>
-    <text x="445" y="92" class="bs">Human clicks approve; zero dupes</text>
+  <text x="256" y="131" class="item-b">Auto-enrichment</text>
+  <text x="256" y="147" class="item-m">Site scrape + Apollo lookup</text>
 
-    <rect x="436" y="116" width="178" height="80" fill="#121d2f" stroke="#58a6ff" stroke-width="1.4"/>
-    <text x="445" y="136" class="bta">6 Revenue Agents</text>
-    <text x="445" y="152" class="bsi">Pre-call briefs &amp; deal proposals</text>
-    <text x="445" y="167" class="bsi">Call summaries &amp; CRM updates</text>
-    <text x="445" y="182" class="bsi">Daily task digests &amp; signup alerts</text>
+  <text x="256" y="177" class="item-b">ICP &amp; fraud checks</text>
+  <text x="256" y="193" class="item-m">LLM fit score, drop junk</text>
 
-    <!-- Col 4 -->
-    <rect x="650" y="26" width="180" height="74" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="659" y="46" class="bt">CRM &amp; Outbound Output</text>
-    <text x="659" y="62" class="bs">Attio / HubSpot + HeyReach + Gmail</text>
-    <text x="659" y="77" class="bsb">$40K booked, ~$155K pipeline</text>
-    <text x="659" y="92" class="bs">22 replies / 6 ICP convos (245 push)</text>
+  <text x="256" y="223" class="item-b">Safe routing</text>
+  <text x="256" y="239" class="item-m">Firestore dedupe, no dupes</text>
 
-    <rect x="650" y="114" width="180" height="82" fill="#161b22" stroke="#6e7681" stroke-width="1.15"/>
-    <text x="659" y="134" class="bt">81-Tool Analytics MCP</text>
-    <text x="659" y="150" class="bs">GSC + GA4 + Ads + HubSpot + Bing</text>
-    <text x="659" y="165" class="bs">Next.js dashboard (Attio + PostHog)</text>
-    <text x="659" y="180" class="bs">Automated weekly reports (~7h/wk)</text>
+  <!-- Arrow 2 -> 3 (accent blue) -->
+  <line x1="420" y1="170" x2="454" y2="170" stroke="#58a6ff" stroke-width="1.7" marker-end="url(#arr-b)"/>
 
-    <!-- Connecting arrows -->
-    <line x1="180" y1="51" x2="216" y2="51" stroke="#9198a1" stroke-width="1.15" marker-end="url(#arrow)"/>
-    <line x1="180" y1="111" x2="216" y2="78" stroke="#9198a1" stroke-width="1.15" marker-end="url(#arrow)"/>
-    <line x1="180" y1="171" x2="216" y2="154" stroke="#9198a1" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <!-- STAGE 3: Cloud Run Agents + Slack (HERO FOCUS STAGE, x=458..642, w=184) -->
+  <rect x="458" y="64" width="184" height="214" rx="5" fill="#111d32" stroke="#3b82f6" stroke-width="1.8"/>
+  <!-- Bolt icon -->
+  <path d="M 480 82 L 473 92 H 478.5 L 476.5 100 L 484.5 90 H 479 Z" fill="#58a6ff"/>
+  <text x="493" y="94" class="card-ha">3. Run agents</text>
+  <line x1="472" y1="108" x2="628" y2="108" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1"/>
 
-    <line x1="398" y1="63" x2="434" y2="63" stroke="#58a6ff" stroke-width="1.3" marker-end="url(#arrow-blue)"/>
-    <line x1="398" y1="155" x2="434" y2="155" stroke="#58a6ff" stroke-width="1.3" marker-end="url(#arrow-blue)"/>
+  <text x="472" y="131" class="item-b">~30s Speed-to-Lead</text>
+  <text x="472" y="147" class="item-t">Drafts reply + calendar slots</text>
 
-    <line x1="614" y1="63" x2="648" y2="63" stroke="#9198a1" stroke-width="1.15" marker-end="url(#arrow)"/>
-    <line x1="614" y1="155" x2="648" y2="155" stroke="#9198a1" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="472" y="177" class="item-b">Human approval first</text>
+  <text x="472" y="193" class="item-t">Deal owner clicks OK in Slack</text>
 
-    <!-- Subtle animated feedback loop -->
-    <path d="M 740 196 L 740 214 L 93 214 L 93 198" fill="none" stroke="#9198a1" stroke-width="1.1" class="flow" marker-end="url(#arrow)"/>
-    <rect x="242" y="204" width="352" height="15" fill="#0d1117"/>
-    <text x="418" y="214" text-anchor="middle" class="bs">attribution &amp; citation feedback loop back into pages, outbound, and spend</text>
-  </g>
+  <text x="472" y="223" class="item-b">6 background agents</text>
+  <text x="472" y="239" class="item-t">Briefs, proposals, CRM sync</text>
 
-  <!-- Footer -->
-  <line x1="22" y1="281" x2="858" y2="281" stroke="#21262d" stroke-width="1"/>
-  <text x="22" y="297" class="foot">Stack: Python, FastAPI, TypeScript, Cloud Run, Firestore, PostHog, Attio, HubSpot, Astro, Next.js, MCP</text>
-  <text x="858" y="297" text-anchor="end" class="foot">Booked revenue and pipeline tracked separately</text>
+  <!-- Subtle live status row inside Stage 3 -->
+  <circle cx="477" cy="262" r="3" fill="#3fb950" class="live-dot"/>
+  <text x="486" y="265" class="stage-num-a">Cloud Run + Slack + Gmail</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="642" y1="170" x2="672" y2="170" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 4: Measure & query (x=676..854, w=178) -->
+  <rect x="676" y="68" width="178" height="206" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <!-- Bar chart icon -->
+  <rect x="690" y="92" width="3.5" height="6" fill="#f0f6fc"/>
+  <rect x="695.5" y="87" width="3.5" height="11" fill="#f0f6fc"/>
+  <rect x="701" y="83" width="3.5" height="15" fill="#f0f6fc"/>
+  <text x="712" y="94" class="card-h">4. Close the loop</text>
+  <line x1="690" y1="108" x2="840" y2="108" stroke="#21262d" stroke-width="1"/>
+
+  <text x="690" y="131" class="item-b">Pipeline tracking</text>
+  <text x="690" y="147" class="item-m">CRM + PostHog + ad spend</text>
+
+  <text x="690" y="177" class="item-b">81-tool Analytics MCP</text>
+  <text x="690" y="193" class="item-m">Ask AI anything on the funnel</text>
+
+  <text x="690" y="223" class="item-b">Automated reports</text>
+  <text x="690" y="239" class="item-m">Weekly traffic &amp; demo digests</text>
+
+  <!-- Clean animated feedback loop underneath -->
+  <path d="M 765 274 V 304 Q 765 312 757 312 H 123 Q 115 312 115 304 V 278" fill="none" stroke="#58a6ff" stroke-opacity="0.75" stroke-width="1.5" class="flow" marker-end="url(#arr-b)"/>
+
+  <!-- Clean pill label centered on the feedback loop -->
+  <rect x="234" y="299" width="412" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="440" y="315" text-anchor="middle" class="loop-t">Attribution &amp; citation data feeds back into pages, outbound, and spend</text>
+
+  <!-- Clean minimal footer -->
+  <line x1="26" y1="336" x2="854" y2="336" stroke="#21262d" stroke-width="1"/>
+  <text x="26" y="353" class="foot">Python · FastAPI · TypeScript · Cloud Run · Firestore · MCP · PostHog · Attio · HubSpot</text>
+  <text x="854" y="353" text-anchor="end" class="foot">human-in-the-loop by default</text>
 </svg>

@@ -89,7 +89,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/gtm-system-diagram-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/gtm-system-diagram.svg" />
-    <img src="./assets/gtm-system-diagram.svg" alt="Figure 1. Architecture of the GTM systems built at SpeechifyAI and Zenskar" width="880" />
+    <img src="./assets/gtm-system-diagram.svg" alt="How I build a GTM engine" width="880" />
   </picture>
 </p>
 
