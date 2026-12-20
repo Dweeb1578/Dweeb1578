@@ -92,33 +92,33 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <img src="./assets/gtm-system-diagram.png" alt="Figure 1. Architecture of the GTM systems built at SpeechifyAI and Zenskar" width="880" />
 </p>
 
-## Best work & things you can actually try
+## Best work
 
-### Interactive demos & research
+### Production GTM & AI systems
 
-- **[VoiceMOS 2026 & MOSaic](https://mosaic-listening-room.vercel.app/)** ([code](https://github.com/Dweeb1578/voicemos-2026))
-  My team won Track 1 of the VoiceMOS Challenge 2026 (ranking first on ACR utterance-level SRCC, which measures how closely predicted speech quality matches human listeners). I also built **MOSaic**, a browser demo using a separate DNSMOS quality model and saved transcripts: open *"The missing medicine"* to hear how a clean recording can still transcribe the wrong drug name.
-- **[Internet Time Machine](https://internet-time-machine-vn.vercel.app/)** ([code](https://github.com/Dweeb1578/internet-time-machine))
-  Stripe's homepage in 2011 said *"Payments for developers"* and in 2026 said *"Financial infrastructure to grow your revenue"*. I built this tool to see everything that changed in between. Plug in any domain or [see how GitHub's pricing changed from 2015 to 2026](https://internet-time-machine-vn.vercel.app/?site=github.com&page=pricing&from=2015&to=2026).
-- **[Delhi EV Charging Simulator](https://delhi-ev-tender-demo.netlify.app/)**
-  Click *"Op 3 Exits"* and then *"2 Swaps"* to see how much coverage a district keeps when an operator drops out, just by regrouping the same charging sites inside a tender.
-- **[Windows XP Portfolio](https://vrishabnair.vercel.app/)**
-  An interactive Windows XP desktop with recorded voice chapters for every company I've worked at, a 30-track project playlist, Minesweeper, and a live sticky-note guestbook.
-
-### GTM engineering & developer tools
-
-- **[Marketing Analytics MCP](https://github.com/Dweeb1578/marketing-analytics-mcp)**
-  81 read-only tools on Cloud Run wiring Google Search Console, GA4, Google Ads, HubSpot, and Bing into one place an assistant can query directly, with caching and fallbacks when an upstream API flakes out.
 - **[SpeechifyAI Growth Agents & Speed-to-Lead](https://vrishabnair.vercel.app/portfolio.html#gtm-agents)**
   Six Cloud Run agents handling pre-call briefs, proposals, transcript summaries, CRM updates, task digests, and signup alerts, paired with a ~30-second inbound service (signed webhooks, Firestore idempotency, account-sticky Deal owner routing, and Slack approval cards before Gmail sends).
+- **[AEO & GEO: AI Search Citations](https://vrishabnair.vercel.app/portfolio.html#ai-search-citations)** ([speechify.ai](https://speechify.ai/), [demos.speechify.ai](https://demos.speechify.ai/))
+  Rebuilt B2B comparison, alternatives, and developer pages in Astro with an interactive pricing calculator and fixed broken agent-404 doc paths with evals and redirects, growing SpeechifyAI pages from ~50 to 3,000+ AI citations in under two months. Earlier at Zenskar, won Google AI Overview citations alongside Chargebee with ~$50K in attributed pipeline.
+- **[Marketing Analytics MCP](https://github.com/Dweeb1578/marketing-analytics-mcp)**
+  81 read-only tools on Cloud Run wiring Google Search Console, GA4, Google Ads, HubSpot, and Bing into one place an assistant can query directly, with caching and fallbacks when an upstream API flakes out.
 - **[Outbound Signal Engine](https://vrishabnair.vercel.app/portfolio.html#outbound-signal-engine)** & **[Reddit Intent Engine](https://github.com/Dweeb1578/reddit-intent-engine)**
   Signal pipelines mining competitor LinkedIn engagers, technical job posts, affiliate rosters, Reddit, Hacker News, and Stack Overflow with Firestore suppression and two-stage LLM filtering. At SpeechifyAI, the first 245-prospect HeyReach push brought 22 replies and 6 ICP conversations.
 - **[GTM Forensics Workbench](https://vrishabnair.vercel.app/portfolio.html#gtm-forensics)** & **[quickstart-check](https://github.com/Dweeb1578/quickstart-check)**
   Disproof-first acquisition diagnostics: a hallucinated-URL 404 redirect mapper using local BGE embeddings, a zero-credit Python Doc-vs-SDK drift checker against live PyPI packages, a cited-author omission harvester, and a local passage-level retrieval lab.
 - **[Hybrid RAG Support Chatbot](https://github.com/Dweeb1578/hybrid-rag-chatbot)**
   FastAPI + Pinecone + BM25 hybrid retrieval with reranking, streaming responses, Redis caching, and an embeddable site widget built for Zenskar.
+
+### Research & developer builds
+
+- **[VoiceMOS 2026 & MOSaic](https://mosaic-listening-room.vercel.app/)** ([code](https://github.com/Dweeb1578/voicemos-2026))
+  My team won Track 1 of the VoiceMOS Challenge 2026 (ranking first on ACR utterance-level SRCC, which measures how closely predicted speech quality matches human listeners). I also built **MOSaic**, a browser demo using a separate DNSMOS quality model and saved transcripts: open *"The missing medicine"* to hear how a clean recording can still transcribe the wrong drug name.
 - **[Agent Continuity Broker](https://vrishabnair.vercel.app/portfolio.html#agent-memory)**
   Local SQLite + MCP shared state across Claude Code, Codex, and Antigravity grouped by repo, worktree, and branch, with credential redaction, stale-test warnings, and zero model or network calls.
+- **[Speechify TTS Integrations](https://docs.pipecat.ai/api-reference/server/services/tts/speechify)**
+  Built the TypeScript `@speechify/vercel` provider and Python Pipecat TTS service, and fixed a User-Agent telemetry bug that had hidden AI SDK traffic from attribution.
+- **[Windows XP Portfolio](https://vrishabnair.vercel.app/)**
+  An interactive Windows XP desktop with recorded voice chapters for every company I've worked at, a 30-track project playlist, Minesweeper, and a live sticky-note guestbook.
 - **[Intern Scout](https://github.com/Dweeb1578/intern-scout)** & **[AI DJ](https://github.com/Dweeb1578/ai-dj)**
   A local Python CLI that searches ATS boards and YC using a plain-English description of the internship you want, plus a beat-matched Demucs stem-swapping CLI that turns a folder of songs into one continuous mix.
 
