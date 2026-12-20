@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="76" viewBox="0 0 214 76" role="img" aria-label="stampmyvisa">
+  <style>
+    .wm { font: 700 14px 'Trebuchet MS', Tahoma, sans-serif; fill: #0f2540; letter-spacing: -0.2px; }
+    .dt { font: 600 10.5px Tahoma, 'Segoe UI', Verdana, sans-serif; fill: #234066; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .disc { transform-origin: 181px 38px; animation: spin 12s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .disc { animation: none; } }
+  </style>
+  <!-- Gently spinning vinyl record peeking out of the sleeve -->
+  <g class="disc">
+    <circle cx="181" cy="38" r="30.5" fill="#171412" stroke="#5c564e" stroke-width="1.2"/>
+    <circle cx="181" cy="38" r="25" fill="none" stroke="#36322d" stroke-width="0.9"/>
+    <circle cx="181" cy="38" r="19" fill="none" stroke="#36322d" stroke-width="0.9"/>
+    <circle cx="181" cy="38" r="13" fill="none" stroke="#36322d" stroke-width="0.9"/>
+    <path d="M 181 11 A 27 27 0 0 1 206 28" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 181 65 A 27 27 0 0 1 156 48" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="181" cy="38" r="8" fill="#e8e0cf"/>
+    <circle cx="181" cy="38" r="2" fill="#171412"/>
+  </g>
+  <!-- Crisp square-cornered vinyl sleeve (zero one-sided accent bars) -->
+  <rect x="1" y="1" width="194" height="74" rx="2" fill="#eef4fb" stroke="#1e40af" stroke-width="1.5"/>
+  <image href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KCjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF83OTFfNzQ4MikiPgo8cGF0aCBkPSJNNC40MjY2NCAyLjg3MjQ2QzQuNDI2NjQgMi43NDMwMiA0LjI4MzIgMi42NjY0MSA0LjE3ODU3IDIuNzQyNjJDMi43NDEwMSAzLjc4OTc5IDEuNzQ5MzUgNS40MTIyMyAxLjU0MjAxIDcuMjcxNTVDMS41MzE0NiA3LjM2NjA5IDEuNjA2NDIgNy40NDc1IDEuNzAxNTUgNy40NDc1SDMuNzQ0MTRDNC4xMjEwOCA3LjQ0NzUgNC40MjY2NCA3LjE0MTkzIDQuNDI2NjQgNi43NjVWMi44NzI0NloiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xLjcwMTU1IDguNTUyNUMxLjYwNjQyIDguNTUyNSAxLjUzMTQ5IDguNjM0MjIgMS41NDIwNCA4LjcyODc2QzEuOTA0MjggMTEuOTc1NiA0LjY1ODE2IDE0LjUgOC4wMDE2NCAxNC41QzguODEyMzEgMTQuNSA5LjU4ODMxIDE0LjM1MTYgMTAuMzA0IDE0LjA4MDVDMTAuMzY2MiAxNC4wNTY5IDEwLjQwNjYgMTMuOTk2OSAxMC40MDY2IDEzLjkzMDRWOS4yMzVDMTAuNDA2NiA4Ljg1ODA3IDEwLjEwMTEgOC41NTI1IDkuNzI0MTQgOC41NTI1TDEuNzAxNTUgOC41NTI1WiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTExLjUxMTYgMTMuMTc0MUMxMS41MTE2IDEzLjMwMjcgMTEuNjUzNCAxMy4zNzk1IDExLjc1ODMgMTMuMzA1MUMxMy4yMzE3IDEyLjI1OTkgMTQuMjUwOCAxMC42MTYzIDE0LjQ2MTMgOC43Mjg0NkMxNC40NzE4IDguNjMzOTIgMTQuMzk2OSA4LjU1MjUgMTQuMzAxNyA4LjU1MjVIMTIuMTk0MUMxMS44MTcyIDguNTUyNSAxMS41MTE2IDguODU4MDcgMTEuNTExNiA5LjIzNVYxMy4xNzQxWiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTE0LjMwMTcgNy40NDc1QzE0LjM5NjkgNy40NDc1IDE0LjQ3MTggNy4zNjU3NyAxNC40NjEyIDcuMjcxMjRDMTQuMDk5IDQuMDI0NDIgMTEuMzQ1MSAxLjUgOC4wMDE2NCAxLjVDNy4xNjU3NSAxLjUgNi4zNjY3MiAxLjY1Nzc4IDUuNjMyNjkgMS45NDUxOUM1LjU3MTM0IDEuOTY5MjEgNS41MzE2NCAyLjAyODc1IDUuNTMxNjQgMi4wOTQ2M1Y2Ljc2NUM1LjUzMTY0IDcuMTQxOTMgNS44MzcyMSA3LjQ0NzUgNi4yMTQxNCA3LjQ0NzVMMTQuMzAxNyA3LjQ0NzVaIiBmaWxsPSJibGFjayIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzc5MV83NDgyIj4KPHJlY3Qgd2lkdGg9IjEzIiBoZWlnaHQ9IjEzIiBmaWxsPSJ3aGl0ZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMS41IDEuNSkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K" x="28" y="16" width="22" height="22" preserveAspectRatio="xMidYMid meet"/>
+  <text x="57" y="32" class="wm">Stamp My Visa</text>
+  <text x="98" y="61" text-anchor="middle" class="dt">May - Jul 2025</text>
+</svg>

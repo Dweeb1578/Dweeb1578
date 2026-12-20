@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://vrishabnair.vercel.app/">
-    <img src="./assets/hero-banner.png" alt="Vrishab Nair - GTM engineer, AI automation, and AI search portfolio" width="880" />
+    <img src="./assets/hero-banner.svg" alt="Vrishab Nair - GTM engineer, AI automation, and AI search portfolio" width="880" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <tr>
     <td width="220" align="center" valign="middle">
       <a href="https://vrishabnair.vercel.app/portfolio.html#gtm-agents">
-        <img src="./assets/company-speechifyai.png" alt="SpeechifyAI" width="196" />
+        <img src="./assets/company-speechifyai.svg" alt="SpeechifyAI" width="196" />
       </a>
     </td>
     <td valign="middle">
@@ -32,7 +32,7 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <tr>
     <td width="220" align="center" valign="middle">
       <a href="https://vrishabnair.vercel.app/portfolio.html#zenskar-aeo">
-        <img src="./assets/company-zenskar.png" alt="Zenskar" width="196" />
+        <img src="./assets/company-zenskar.svg" alt="Zenskar" width="196" />
       </a>
     </td>
     <td valign="middle">
@@ -43,7 +43,7 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <tr>
     <td width="220" align="center" valign="middle">
       <a href="https://vrishabnair.vercel.app/portfolio.html#pinch-founders-office">
-        <img src="./assets/company-pinch.png" alt="Pinch" width="196" />
+        <img src="./assets/company-pinch.svg" alt="Pinch" width="196" />
       </a>
     </td>
     <td valign="middle">
@@ -54,7 +54,7 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <tr>
     <td width="220" align="center" valign="middle">
       <a href="https://vrishabnair.vercel.app/portfolio.html#stampmyvisa-ops">
-        <img src="./assets/company-stampmyvisa.png" alt="Stamp My Visa" width="196" />
+        <img src="./assets/company-stampmyvisa.svg" alt="Stamp My Visa" width="196" />
       </a>
     </td>
     <td valign="middle">
@@ -65,7 +65,7 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <tr>
     <td width="220" align="center" valign="middle">
       <a href="https://vrishabnair.vercel.app/portfolio.html#schmooze-campaigns">
-        <img src="./assets/company-schmooze.png" alt="Schmooze" width="196" />
+        <img src="./assets/company-schmooze.svg" alt="Schmooze" width="196" />
       </a>
     </td>
     <td valign="middle">
@@ -76,7 +76,7 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   <tr>
     <td width="220" align="center" valign="middle">
       <a href="https://vrishabnair.vercel.app/portfolio.html#namnam-pm">
-        <img src="./assets/company-namnam.png" alt="Nam Nam Foods" width="196" />
+        <img src="./assets/company-namnam.svg" alt="Nam Nam Foods" width="196" />
       </a>
     </td>
     <td valign="middle">
@@ -90,9 +90,9 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/gtm-system-diagram-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/gtm-system-diagram.png" />
-    <img src="./assets/gtm-system-diagram.png" alt="Figure 1. Architecture of the GTM systems built at SpeechifyAI and Zenskar" width="880" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gtm-system-diagram-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gtm-system-diagram.svg" />
+    <img src="./assets/gtm-system-diagram.svg" alt="Figure 1. Architecture of the GTM systems built at SpeechifyAI and Zenskar" width="880" />
   </picture>
 </p>
 
@@ -125,6 +125,20 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
   An interactive Windows XP desktop with recorded voice chapters for every company I've worked at, a 30-track project playlist, Minesweeper, and a live sticky-note guestbook.
 - **[Intern Scout](https://github.com/Dweeb1578/intern-scout)** & **[AI DJ](https://github.com/Dweeb1578/ai-dj)**
   A local Python CLI that searches ATS boards and YC using a plain-English description of the internship you want, plus a beat-matched Demucs stem-swapping CLI that turns a folder of songs into one continuous mix.
+
+## Recently active on GitHub
+
+<!-- recent-work:start -->
+| Repository | What it does | Language | Last push |
+| --- | --- | --- | --- |
+| [**vrishab-portfolio**](https://github.com/Dweeb1578/vrishab-portfolio) | My earlier 3D portfolio. See vrishabnair.vercel.app for my current Windows XP portfolio. | TypeScript | 2026-12-15 |
+| [**ai-dj**](https://github.com/Dweeb1578/ai-dj) | Turn a playlist or folder of songs into a continuous DJ mix. Hear a 30-second transition below. | Python | 2026-12-15 |
+| [**intern-scout**](https://github.com/Dweeb1578/intern-scout) | Describe the internship you want. This Python CLI searches job boards and ranks the openings that fit. | Python | 2026-12-15 |
+| [**reddit-intent-engine**](https://github.com/Dweeb1578/reddit-intent-engine) | Find people researching billing tools on Reddit, Hacker News and Stack Overflow. Send the most promising posts to Slack. | Python | 2026-12-15 |
+| [**voicemos-2026**](https://github.com/Dweeb1578/voicemos-2026) | WhisperMOSNet for VoiceMOS 2026 Track 1. Try the separate MOSaic listening room. | Python | 2026-12-15 |
+
+<sub>Updated automatically via GitHub Actions on 2026-12-20.</sub>
+<!-- recent-work:end -->
 
 ## Outside of work
 

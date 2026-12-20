@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="76" viewBox="0 0 214 76" role="img" aria-label="pinch">
+  <style>
+    .wm { font: 700 14px 'Trebuchet MS', Tahoma, sans-serif; fill: #ffffff; letter-spacing: -0.2px; }
+    .dt { font: 600 10.5px Tahoma, 'Segoe UI', Verdana, sans-serif; fill: #edf2ff; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .disc { transform-origin: 181px 38px; animation: spin 10s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .disc { animation: none; } }
+  </style>
+  <!-- Gently spinning vinyl record peeking out of the sleeve -->
+  <g class="disc">
+    <circle cx="181" cy="38" r="30.5" fill="#171412" stroke="#5c564e" stroke-width="1.2"/>
+    <circle cx="181" cy="38" r="25" fill="none" stroke="#36322d" stroke-width="0.9"/>
+    <circle cx="181" cy="38" r="19" fill="none" stroke="#36322d" stroke-width="0.9"/>
+    <circle cx="181" cy="38" r="13" fill="none" stroke="#36322d" stroke-width="0.9"/>
+    <path d="M 181 11 A 27 27 0 0 1 206 28" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 181 65 A 27 27 0 0 1 156 48" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="181" cy="38" r="8" fill="#e8e0cf"/>
+    <circle cx="181" cy="38" r="2" fill="#171412"/>
+  </g>
+  <!-- Crisp square-cornered vinyl sleeve (zero one-sided accent bars) -->
+  <rect x="1" y="1" width="194" height="74" rx="2" fill="#2454e6" stroke="#12349c" stroke-width="1.5"/>
+  <image href="data:image/png;base64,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" x="38" y="14" width="120" height="28" preserveAspectRatio="xMidYMid meet"/>
+  
+  <text x="98" y="61" text-anchor="middle" class="dt">May - Aug 2025</text>
+</svg>
