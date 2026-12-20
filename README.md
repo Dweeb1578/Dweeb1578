@@ -89,7 +89,11 @@ Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, H
 ## How the GTM systems connect
 
 <p align="center">
-  <img src="./assets/gtm-system-diagram.png" alt="Figure 1. Architecture of the GTM systems built at SpeechifyAI and Zenskar" width="880" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gtm-system-diagram-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gtm-system-diagram.png" />
+    <img src="./assets/gtm-system-diagram.png" alt="Figure 1. Architecture of the GTM systems built at SpeechifyAI and Zenskar" width="880" />
+  </picture>
 </p>
 
 ## Best work
