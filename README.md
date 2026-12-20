@@ -6,14 +6,11 @@
 
 <p align="center">
   <a href="https://vrishabnair.vercel.app/"><b>Windows XP Portfolio</b></a> ·
+  <a href="https://vrishabnair.vercel.app/portfolio.html"><b>Editorial View</b></a> ·
   <a href="https://vrishabnair.vercel.app/resume.html"><b>Resume</b></a> ·
   <a href="https://www.linkedin.com/in/vrishab-nair-212769290/"><b>LinkedIn</b></a> ·
   <a href="mailto:vrishabnair44@gmail.com"><b>vrishabnair44@gmail.com</b></a>
 </p>
-
----
-
-Hey, I'm Vrishab :) I study Physics and Electrical Engineering at BITS Pilani, Hyderabad, and most of my time outside class goes into building GTM systems, Cloud Run agents, developer tools, and AI-search funnels.
 
 ## Companies I've worked with
 
