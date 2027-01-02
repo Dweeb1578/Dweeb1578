@@ -128,13 +128,13 @@
 <!-- recent-work:start -->
 | Repository | What it does | Language | Last push |
 | --- | --- | --- | --- |
+| [**garmin-trainer**](https://github.com/Dweeb1578/garmin-trainer) | Personal trainer built on your own Garmin data | Python | 2027-01-02 |
 | [**vrishab-portfolio**](https://github.com/Dweeb1578/vrishab-portfolio) | My earlier 3D portfolio. See vrishabnair.vercel.app for my current Windows XP portfolio. | TypeScript | 2026-12-15 |
 | [**ai-dj**](https://github.com/Dweeb1578/ai-dj) | Turn a playlist or folder of songs into a continuous DJ mix. Hear a 30-second transition below. | Python | 2026-12-15 |
 | [**intern-scout**](https://github.com/Dweeb1578/intern-scout) | Describe the internship you want. This Python CLI searches job boards and ranks the openings that fit. | Python | 2026-12-15 |
 | [**reddit-intent-engine**](https://github.com/Dweeb1578/reddit-intent-engine) | Find people researching billing tools on Reddit, Hacker News and Stack Overflow. Send the most promising posts to Slack. | Python | 2026-12-15 |
-| [**voicemos-2026**](https://github.com/Dweeb1578/voicemos-2026) | WhisperMOSNet for VoiceMOS 2026 Track 1. Try the separate MOSaic listening room. | Python | 2026-12-15 |
 
-<sub>Updated automatically via GitHub Actions on 2027-01-01.</sub>
+<sub>Updated automatically via GitHub Actions on 2027-01-02.</sub>
 <!-- recent-work:end -->
 
 ## Outside of work
